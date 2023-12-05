@@ -34,10 +34,10 @@ b.	Type: VirtualBox (VDI) 64bit
 ## 1.	Download and install Jenkins in the Ubuntu VM
 ![Q3 1](https://github.com/AnuhariniN/73772121107/assets/152777185/4e7b8960-e1e1-4871-9bdd-99933b327e0f)
 
-## 2.	Configure Jenkins with the user name of your register number and take the screenshot of the homepage
+## 2.	Configure Jenkins with the user name of your register number 
 ![Q3 2](https://github.com/AnuhariniN/73772121107/assets/152777185/e7db5cc8-7d37-43ce-bb57-1e20df23a046)
 
-## 3.	Create a freestyle projectwith the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command
+## 3.	Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command
 ![Q3 3](https://github.com/AnuhariniN/73772121107/assets/152777185/934bc324-ee3e-4c2f-85cb-4071e704cbad)
 
 ## 4. Freestyle job output
@@ -61,7 +61,7 @@ d.	Register Number:
 e.	Area of Interest:
 ![Q4 2](https://github.com/AnuhariniN/73772121107/assets/152777185/b30301db-9550-459b-bd50-3d19d449e27c)
 
-## 3.	Test the app locally and take the screenshot 
+## 3.	Test the app locally 
 ![Q4 3 a](https://github.com/AnuhariniN/73772121107/assets/152777185/4649fc22-5686-47b7-aac3-979062f51c73)
 ![Q4 3 b](https://github.com/AnuhariniN/73772121107/assets/152777185/654c5c55-8ddf-4690-b9d8-544d0e07d13e)
 
