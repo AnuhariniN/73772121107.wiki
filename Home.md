@@ -10,7 +10,7 @@ a.	Image: Ubuntu 23.10 Mantic Minotaur
 b.	Type: VirtualBox (VDI) 64bit
 ![Q1 2](https://github.com/AnuhariniN/73772121107/assets/152777185/043f0b34-879e-4489-b51b-541b5f50f5d3)
 
-## 3.	Import the Ubuntu VM in the virtual boxby creating a new VM.
+## 3.	Import the Ubuntu VM in the virtual box by creating a new VM.
 ![Q1 3](https://github.com/AnuhariniN/73772121107/assets/152777185/88e9eb70-2865-4404-8384-3bcbfa5c87cd)
 
 ## 4.	Take the screenshot of the login screen of the Ubuntu OS.
@@ -18,7 +18,7 @@ b.	Type: VirtualBox (VDI) 64bit
 
 # Q2 : Git + GitHub
 
-##1. Git installation and version
+## 1. Git installation and version
 ![Q2 1](https://github.com/AnuhariniN/73772121107/assets/152777185/4f4b8625-3d66-41c9-aac8-5ffa61a686a1)
 
 ## 2.	Create GitHub account with personal mail ID. 
