@@ -30,17 +30,17 @@ b.	Type: VirtualBox (VDI) 64bit
 ## 4. Freestyle job output
 ![Q3 4](https://github.com/AnuhariniN/73772121107/assets/152777185/dbfc5c4c-e1f8-4304-9b9b-1c57a97c7300)
 
-#Q4 : Create React App
+# Q4 : Create React App
 
 ## Installation and Version
 ![Q4 a](https://github.com/AnuhariniN/73772121107/assets/152777185/0f310190-d45e-4e11-b336-1ee9d2cbfecf)
 
 ![Q4 b](https://github.com/AnuhariniN/73772121107/assets/152777185/be19e299-9b3d-450c-aa9c-3fe56be604df)
 
-##1.	Create a basic react app 
+## 1.	Create a basic react app 
 ![Q4 1](https://github.com/AnuhariniN/73772121107/assets/152777185/62ec0bf3-4d86-424e-aad6-602e9c3e2d4d)
 
-##2.	Edit the app to display the below mentioned details: 
+## 2.	Edit the app to display the below mentioned details: 
 a.	Name:
 b.	Department:
 c.	Year:
@@ -48,7 +48,7 @@ d.	Register Number:
 e.	Area of Interest:
 ![Q4 2](https://github.com/AnuhariniN/73772121107/assets/152777185/b30301db-9550-459b-bd50-3d19d449e27c)
 
-##3.	Test the app locally and take the screenshot 
+## 3.	Test the app locally and take the screenshot 
 ![Q4 3 a](https://github.com/AnuhariniN/73772121107/assets/152777185/4649fc22-5686-47b7-aac3-979062f51c73)
 ![Q4 3 b](https://github.com/AnuhariniN/73772121107/assets/152777185/654c5c55-8ddf-4690-b9d8-544d0e07d13e)
 
