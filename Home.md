@@ -16,6 +16,19 @@ b.	Type: VirtualBox (VDI) 64bit
 ## 4.	Take the screenshot of the login screen of the Ubuntu OS.
 ![Q1 4](https://github.com/AnuhariniN/73772121107/assets/152777185/1c0f9f14-9546-4e1d-a72b-510e72744f2b)
 
+# Q2 : Git + GitHub
+
+##1. Git installation and version
+![Q2 1](https://github.com/AnuhariniN/73772121107/assets/152777185/4f4b8625-3d66-41c9-aac8-5ffa61a686a1)
+
+## 2.	Create GitHub account with personal mail ID. 
+![Q2 2](https://github.com/AnuhariniN/73772121107/assets/152777185/44431117-d11b-403e-b3f0-8506e29f19f4)
+
+## 3.	Create a remote repo in Github account with the name as register_number.
+![Q2 3](https://github.com/AnuhariniN/73772121107/assets/152777185/9220446c-b5c7-4bc6-be9b-7010aa83a1c7)
+
+
+
 # Q3 : Jenkins
 
 ## 1.	Download and install Jenkins in the Ubuntu VM
