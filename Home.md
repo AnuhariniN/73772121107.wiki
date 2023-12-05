@@ -1,5 +1,5 @@
 Welcome to the 73772121107 wiki!
-
+# ASSIGNMENT 1
 # Q1 : Visualisation
 
 ## 1.	Download and install Virtual Box.
@@ -52,5 +52,10 @@ e.	Area of Interest:
 ![Q4 3 a](https://github.com/AnuhariniN/73772121107/assets/152777185/4649fc22-5686-47b7-aac3-979062f51c73)
 ![Q4 3 b](https://github.com/AnuhariniN/73772121107/assets/152777185/654c5c55-8ddf-4690-b9d8-544d0e07d13e)
 
+# ASSIGNMENT 2
+# Q1: Configuration Management | Ansible 
+
+## 1.	Download and install Ansible in the Ubuntu VM 
+![Q1 1](https://github.com/AnuhariniN/73772121107/assets/152777185/584013ee-6638-49e0-a7a8-634c054d29e4)
 
 
