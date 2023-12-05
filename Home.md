@@ -13,7 +13,7 @@ b.	Type: VirtualBox (VDI) 64bit
 ## 3.	Import the Ubuntu VM in the virtual box by creating a new VM.
 ![Q1 3](https://github.com/AnuhariniN/73772121107/assets/152777185/88e9eb70-2865-4404-8384-3bcbfa5c87cd)
 
-## 4.	Take the screenshot of the login screen of the Ubuntu OS.
+## 4.	Screenshot of the login screen of the Ubuntu OS.
 ![Q1 4](https://github.com/AnuhariniN/73772121107/assets/152777185/1c0f9f14-9546-4e1d-a72b-510e72744f2b)
 
 # Q2 : Git + GitHub
