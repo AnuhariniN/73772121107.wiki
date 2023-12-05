@@ -1,6 +1,6 @@
 Welcome to the 73772121107 wiki!
 # ASSIGNMENT 1
-# Q1 : Visualisation
+# Q1 : Visualization
 
 ## 1.	Download and install Virtual Box.
 ![Q1 1](https://github.com/AnuhariniN/73772121107/assets/152777185/2935fe70-728c-4e9e-8963-6c3414d44fa9)
