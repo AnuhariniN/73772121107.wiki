@@ -62,8 +62,9 @@ e.	Area of Interest:
 ![Q4 2](https://github.com/AnuhariniN/73772121107/assets/152777185/b30301db-9550-459b-bd50-3d19d449e27c)
 
 ## 3.	Test the app locally 
-![Q4 3 a](https://github.com/AnuhariniN/73772121107/assets/152777185/4649fc22-5686-47b7-aac3-979062f51c73)
-![Q4 3 b](https://github.com/AnuhariniN/73772121107/assets/152777185/654c5c55-8ddf-4690-b9d8-544d0e07d13e)
+![Q4 3 (2)](https://github.com/AnuhariniN/73772121107/assets/152777185/f0d4d812-0fe7-4fbf-97e2-1e2febc001e2)
+![Q4 3](https://github.com/AnuhariniN/73772121107/assets/152777185/114bf78d-8577-43e4-82bc-83f96786b7e5)
+
 
 # ASSIGNMENT 2
 # Q1: Configuration Management | Ansible 
