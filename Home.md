@@ -21,10 +21,11 @@ b.	Type: VirtualBox (VDI) 64bit
 # Q2 : Git + GitHub
 
 ## 1. Git installation and version
+![Q2 1a](https://github.com/AnuhariniN/73772121107/assets/152777185/aee6ad59-2c3c-4f75-ade4-b107f05c5800)
 ![Q2 1](https://github.com/AnuhariniN/73772121107/assets/152777185/4f4b8625-3d66-41c9-aac8-5ffa61a686a1)
 
+
 ## 2.	Create GitHub account with personal mail ID. 
-![Q2 1a](https://github.com/AnuhariniN/73772121107/assets/152777185/aee6ad59-2c3c-4f75-ade4-b107f05c5800)
 ![Q2 2](https://github.com/AnuhariniN/73772121107/assets/152777185/44431117-d11b-403e-b3f0-8506e29f19f4)
 
 ## 3.	Create a remote repo in Github account with the name as register_number.
