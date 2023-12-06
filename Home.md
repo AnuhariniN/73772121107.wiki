@@ -91,6 +91,8 @@ e.	Area of Interest:
 # Q8 : Dev.to Post
 
 ##  1.	Create an account in Dev.to website.
+
+![Q8 1 a](https://github.com/AnuhariniN/73772121107/assets/152777185/0beba1f0-3127-4361-aabb-58b33669518a)
 ![Q8 1](https://github.com/AnuhariniN/73772121107/assets/152777185/4dd850bd-10c8-40f4-a183-9734f92febea)
 
 ##  2.	Create a public post in the same website for the given tool with the given template: 
