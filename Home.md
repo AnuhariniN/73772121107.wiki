@@ -27,6 +27,22 @@ b.	Type: VirtualBox (VDI) 64bit
 ## 3.	Create a remote repo in Github account with the name as register_number.
 ![Q2 3](https://github.com/AnuhariniN/73772121107/assets/152777185/9220446c-b5c7-4bc6-be9b-7010aa83a1c7)
 
+## 4.	Create a file with in the format register_number.txt
+a.	Name:
+b.	Department:
+c.	Year:
+d.	Register Number:
+e.	Area of Interest:
+![Q2 4](https://github.com/AnuhariniN/73772121107/assets/152777185/3fe4f962-f7dd-4a60-a726-ab65afbd1ca6)
+
+## 5.	Add the file to the staging area. 
+![Q2 5](https://github.com/AnuhariniN/73772121107/assets/152777185/88288c4f-7f40-45da-8678-d6a86041aeb5)
+
+## 6.	Commit the file to the repository.
+![Q2 6](https://github.com/AnuhariniN/73772121107/assets/152777185/3420118d-1170-4111-a8d4-f64008c9e3d7)
+
+## 7.	Push the file to the remote repository.
+![Q2 7](https://github.com/AnuhariniN/73772121107/assets/152777185/071c6c71-e28d-45e9-bd8e-324cf7d7255f)
 
 
 # Q3 : Jenkins
