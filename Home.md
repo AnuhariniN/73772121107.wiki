@@ -72,4 +72,10 @@ e.	Area of Interest:
 ## 1.	Download and install Ansible in the Ubuntu VM 
 ![Q1 1](https://github.com/AnuhariniN/73772121107/assets/152777185/584013ee-6638-49e0-a7a8-634c054d29e4)
 
+# Q2 : Containerization and Orchestration | Docker
+
+## 1.	Download and install Docker in the Ubuntu VM 
+![Q2 1](https://github.com/AnuhariniN/73772121107/assets/152777185/9fb31dab-797b-4d54-87d8-21a01810ae1d)
+![Q2 1a](https://github.com/AnuhariniN/73772121107/assets/152777185/0c3e45ff-853c-4986-a5d8-8df77328423c)
+
 
