@@ -65,6 +65,11 @@ e.	Area of Interest:
 ![Q4 3 (2)](https://github.com/AnuhariniN/73772121107/assets/152777185/f0d4d812-0fe7-4fbf-97e2-1e2febc001e2)
 ![Q4 3](https://github.com/AnuhariniN/73772121107/assets/152777185/114bf78d-8577-43e4-82bc-83f96786b7e5)
 
+# Q5 : Deploy the app in Github Pages via Jenkins
+
+## 1. Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB 
+![Q5 1](https://github.com/AnuhariniN/73772121107/assets/152777185/6ff79ff1-622e-4a19-9149-2f35da1fa8e7)
+
 
 # ASSIGNMENT 2
 # Q1: Configuration Management | Ansible 
