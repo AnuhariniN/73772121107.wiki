@@ -78,4 +78,16 @@ e.	Area of Interest:
 ![Q2 1](https://github.com/AnuhariniN/73772121107/assets/152777185/9fb31dab-797b-4d54-87d8-21a01810ae1d)
 ![Q2 1a](https://github.com/AnuhariniN/73772121107/assets/152777185/0c3e45ff-853c-4986-a5d8-8df77328423c)
 
+## 2.	Create an account in DockerHub with the personal email 
+![Q2 2](https://github.com/AnuhariniN/73772121107/assets/152777185/b8403e10-d6bc-4590-9adb-67c76202ffce)
+
+# Q3 : Prometheus 
+
+## 1.	Download and install Prometheus in the Ubuntu 
+![Q3 1](https://github.com/AnuhariniN/73772121107/assets/152777185
+![Q3 1a](https://github.com/AnuhariniN/73772121107/assets/152777185/e331fb04-706f-451a-a7a0-2c7d66d1666e)
+/d168ec04-11e1-4744-a4d9-0066ab318e21)
+
+
+
 
