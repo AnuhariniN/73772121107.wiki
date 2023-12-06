@@ -56,6 +56,11 @@ e.	Area of Interest:
 ![Q3 1](https://github.com/AnuhariniN/73772121107/assets/152777185/4e7b8960-e1e1-4871-9bdd-99933b327e0f)
 
 ## 2.	Configure Jenkins with the user name of your register number 
+![Q3 x](https://github.com/AnuhariniN/73772121107/assets/152777185/b647248a-3ac9-4e8d-975e-d52ee9fd2eea)
+![Q3 y](https://github.com/AnuhariniN/73772121107/assets/152777185/af9efdd4-14f6-464f-9788-d0a92745e5d6)
+
+![Q3 z](https://github.com/AnuhariniN/73772121107/assets/152777185/69b494c7-f086-47c4-93e0-050e7f38a357)
+
 ![Q3 2](https://github.com/AnuhariniN/73772121107/assets/152777185/e7db5cc8-7d37-43ce-bb57-1e20df23a046)
 
 ## 3.	Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command
