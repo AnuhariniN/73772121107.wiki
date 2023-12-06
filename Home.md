@@ -37,6 +37,7 @@ e.	Area of Interest:
 
 ## 5.	Add the file to the staging area. 
 ![Q2 5](https://github.com/AnuhariniN/73772121107/assets/152777185/88288c4f-7f40-45da-8678-d6a86041aeb5)
+![Q2 5 a](https://github.com/AnuhariniN/73772121107/assets/152777185/23e30236-9e6e-4544-845f-4330703c02c3)
 
 ## 6.	Commit the file to the repository.
 ![Q2 6](https://github.com/AnuhariniN/73772121107/assets/152777185/3420118d-1170-4111-a8d4-f64008c9e3d7)
