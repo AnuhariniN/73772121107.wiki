@@ -84,10 +84,9 @@ e.	Area of Interest:
 # Q3 : Prometheus 
 
 ## 1.	Download and install Prometheus in the Ubuntu 
-![Q3 1](https://github.com/AnuhariniN/73772121107/assets/152777185
-![Q3 1a](https://github.com/AnuhariniN/73772121107/assets/152777185/e331fb04-706f-451a-a7a0-2c7d66d1666e)
-/d168ec04-11e1-4744-a4d9-0066ab318e21)
 
+![Q3 1](https://github.com/AnuhariniN/73772121107/assets/152777185/94319d37-9f20-47c4-a54f-2f3fa3224e6c)
+![Q3 1a](https://github.com/AnuhariniN/73772121107/assets/152777185/c401afbd-ae60-447f-abce-c4281f317376)
 
 
 
