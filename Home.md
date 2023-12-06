@@ -88,5 +88,17 @@ e.	Area of Interest:
 ![Q3 1](https://github.com/AnuhariniN/73772121107/assets/152777185/94319d37-9f20-47c4-a54f-2f3fa3224e6c)
 ![Q3 1a](https://github.com/AnuhariniN/73772121107/assets/152777185/c401afbd-ae60-447f-abce-c4281f317376)
 
+# Q8 : Dev.to Post
+
+##  1.	Create an account in Dev.to website.
+![Q8 1](https://github.com/AnuhariniN/73772121107/assets/152777185/4dd850bd-10c8-40f4-a183-9734f92febea)
+
+##  2.	Create a public post in the same website for the given tool with the given template: 
+a.	Programming Language used to create that tool
+b.	Parent Company of that tool
+c.	Tool Overview: Purpose and Functionality
+d.	Logo of that tool
+e.	Whether it is open source or paid one
+![Q8 2](https://github.com/AnuhariniN/73772121107/assets/152777185/64c9b935-4096-4911-b45d-fa84d56c4314)
 
 
