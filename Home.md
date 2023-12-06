@@ -9,7 +9,7 @@ Welcome to the 73772121107 wiki!
 a.	Image: Ubuntu 23.10 Mantic Minotaur
 b.	Type: VirtualBox (VDI) 64bit
 ![Q1 2](https://github.com/AnuhariniN/73772121107/assets/152777185/043f0b34-879e-4489-b51b-541b5f50f5d3)
-![Q1 2a](https://github.com/AnuhariniN/73772121107/assets/152777185/93840c03-d63c-40d6-bc6f-62d8ffa70474)
+![Q1 2b](https://github.com/AnuhariniN/73772121107/assets/152777185/d8038354-2ae4-48c3-998c-fd4b7e993fce)
 
 
 ## 3.	Import the Ubuntu VM in the virtual box by creating a new VM.
