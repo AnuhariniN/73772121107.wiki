@@ -108,6 +108,16 @@ e.	Area of Interest:
 ## 1.	Download and install Ansible in the Ubuntu VM 
 ![Q1 1](https://github.com/AnuhariniN/73772121107/assets/152777185/584013ee-6638-49e0-a7a8-634c054d29e4)
 
+## 2.	Write a playbook to perform the below mentioned things:
+### a.	Create a file named Registration_Number.txt
+![Q1 2a](https://github.com/AnuhariniN/73772121107/assets/152777185/acb47f5d-c440-4687-ac7f-df98687a8148)
+
+### b.	Create a file named Registration_Number
+![Q1 2b](https://github.com/AnuhariniN/73772121107/assets/152777185/a95c4e9d-c2ec-4788-8562-c03a7a5edadc)
+![Q1 2c](https://github.com/AnuhariniN/73772121107/assets/152777185/562f6ac0-c603-4dff-a06a-86aa23ef09f1)
+
+
+
 # Q2 : Containerization and Orchestration | Docker
 
 ## 1.	Download and install Docker in the Ubuntu VM 
