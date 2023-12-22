@@ -156,13 +156,24 @@ e.	Area of Interest:
 ## 3.	Confirm that Prometheus is up and running by accessing its web interface.
 ![Q3 3](https://github.com/AnuhariniN/73772121107/assets/152777185/f063b35f-8f9e-40fe-a1e8-5546110d3fcb)
 
-
-
 ## 4.	Check the "Targets" page to ensure that Prometheus is successfully scraping metrics. 
 ![Q3 4 a (2)](https://github.com/AnuhariniN/73772121107/assets/152777185/f683e5d0-3bf2-4b24-809b-8b97bbc1cf34)
 ![Q3 4 A](https://github.com/AnuhariniN/73772121107/assets/152777185/5ba12e69-77ce-4b2b-afc4-bf34b454afbf)
 ![Q3 4 B](https://github.com/AnuhariniN/73772121107/assets/152777185/6bee92fb-0726-4d3d-96f6-f6abf6bec88d)
 ![Q3 4 C](https://github.com/AnuhariniN/73772121107/assets/152777185/55639191-406b-4c71-966b-af94961a2fc9)
+
+# Q4 : Grafana
+## 1.	Download and install Grafana in the Ubuntu VM 
+![Q4 1 a](https://github.com/AnuhariniN/73772121107/assets/152777185/b395327c-4938-498f-b030-25da58d4c2fe)
+![Q4 1 b](https://github.com/AnuhariniN/73772121107/assets/152777185/fac387e6-6ff6-4b8b-bf49-279ef5c77dde)
+
+## 2.	Configure Prometheus as a data source in Grafana. 
+![Q4 2 a](https://github.com/AnuhariniN/73772121107/assets/152777185/ca645cad-5a8b-4861-b5ce-a775076e46f1)
+![Q4 2 b](https://github.com/AnuhariniN/73772121107/assets/152777185/2f25da80-3767-46d5-889d-a0a3d2718ffb)
+![Q4 2 c](https://github.com/AnuhariniN/73772121107/assets/152777185/2a6b81e2-3a6f-4071-a627-acaeca032eb4)
+![Q4 2 d](https://github.com/AnuhariniN/73772121107/assets/152777185/860beaa3-62b7-4e3d-8010-53e876f71655)
+![Q4 2 e](https://github.com/AnuhariniN/73772121107/assets/152777185/ae0be45f-a32b-4857-9a91-087307880f2e)
+
 
 # Q8 : Dev.to Post
 
