@@ -148,12 +148,17 @@ e.	Area of Interest:
 ![Q3 1a](https://github.com/AnuhariniN/73772121107/assets/152777185/c401afbd-ae60-447f-abce-c4281f317376)
 
 ## 2.	Configure Prometheus to scrape basic metrics from the machine itself. 
-![Q3 2](https://github.com/AnuhariniN/73772121107/assets/152777185/8ea5e5a3-6889-4bb1-bc04-d9e4a77d5495)
+![Q3 2 A](https://github.com/AnuhariniN/73772121107/assets/152777185/b2d00712-58e6-45f1-b4b8-25e3e297265f)
+![Uploading Q3 2 B.jpeg…]()
+![Uploading Q3 2.jpeg…]()
+
 
 ## 3.	Confirm that Prometheus is up and running by accessing its web interface.
-![Q3 3](https://github.com/AnuhariniN/73772121107/assets/152777185/be7a5c6a-73db-4eda-b372-f3aba6666905)
+![Uploading Q3 3.jpeg…]()
+
 
 ## 4.	Check the "Targets" page to ensure that Prometheus is successfully scraping metrics. 
+![Uploading Q3 4 a (2).jpeg…]()
 ![Q3 4 A](https://github.com/AnuhariniN/73772121107/assets/152777185/5ba12e69-77ce-4b2b-afc4-bf34b454afbf)
 ![Q3 4 B](https://github.com/AnuhariniN/73772121107/assets/152777185/6bee92fb-0726-4d3d-96f6-f6abf6bec88d)
 ![Q3 4 C](https://github.com/AnuhariniN/73772121107/assets/152777185/55639191-406b-4c71-966b-af94961a2fc9)
