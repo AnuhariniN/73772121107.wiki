@@ -128,7 +128,7 @@ e.	Area of Interest:
 ![Q2 2](https://github.com/AnuhariniN/73772121107/assets/152777185/b8403e10-d6bc-4590-9adb-67c76202ffce)
 
 ## 3.	a.	Pull the image called alpine
-![Q2 3 A](https://github.com/AnuhariniN/73772121107/assets/152777185/8d79f3e1-d903-4d1f-b773-2e6d9c894024)
+![Q2 3 A (2)](https://github.com/AnuhariniN/73772121107/assets/152777185/36ae026a-96c8-428d-8237-97b68364b284)
 
 ## 3. b.	Tag the alpine image with your register_number
 ![Q2 3 B](https://github.com/AnuhariniN/73772121107/assets/152777185/a1db5ece-37d6-418e-bf2d-620d05902803)
