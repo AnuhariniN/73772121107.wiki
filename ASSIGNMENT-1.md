@@ -100,6 +100,8 @@ e.	Area of Interest:
 
 ## 1. Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB 
 ![Q5 1](https://github.com/AnuhariniN/73772121107/assets/152777185/6ff79ff1-622e-4a19-9149-2f35da1fa8e7)
+
+## 2.	Automate the deployment of above created code in this job. The job should be successfully executed 
 ![Q4 4 a](https://github.com/AnuhariniN/73772121107/assets/152777185/05402317-1367-4cda-816a-1931c6b18e92)
 ![Q4 4b](https://github.com/AnuhariniN/73772121107/assets/152777185/f5ec2ee4-6549-45d0-b333-d44b2781f555)
 ![Q4 4c](https://github.com/AnuhariniN/73772121107/assets/152777185/9f4d4048-011a-4d73-8083-6cfa888b54cc)
