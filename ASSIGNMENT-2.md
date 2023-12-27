@@ -11,7 +11,11 @@
 ### b.	Create a file named Registration_Number
 ![Q1 2b](https://github.com/AnuhariniN/73772121107/assets/152777185/a95c4e9d-c2ec-4788-8562-c03a7a5edadc)
 ![Q1 2c](https://github.com/AnuhariniN/73772121107/assets/152777185/562f6ac0-c603-4dff-a06a-86aa23ef09f1)
-
+### c.	Install the package called tree
+![Q1 3 A](https://github.com/AnuhariniN/73772121107/assets/152777185/752fd653-9e19-42cb-a034-da8d9b412926)
+![Q1 3 B](https://github.com/AnuhariniN/73772121107/assets/152777185/694c4874-bb52-4238-973f-b5043240881a)
+![Q1 3 C](https://github.com/AnuhariniN/73772121107/assets/152777185/42c3b278-4b47-4247-8918-85d8a6dc9302)
+![Q1 3 D](https://github.com/AnuhariniN/73772121107/assets/152777185/74963206-29e1-45d5-8dd9-1465de19c97b)
 
 
 # Q2 : Containerization and Orchestration | Docker
